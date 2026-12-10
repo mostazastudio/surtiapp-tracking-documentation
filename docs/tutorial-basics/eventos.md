@@ -115,6 +115,8 @@ Se usa para medir cuando el usuario realiza una busqueda en el catalogo de produ
 | --- | --- | --- | --- | --- |
 |[`nombre_pantalla`](../tutorial-extras/parametros-basicos.md#nombre_pantalla)| `string` | Si | ProductCatalogView | nombre de la pantalla que se esta visualizando |
 |[`search_term`](../tutorial-extras/parametros-basicos.md#search_term)| `string` | No | detergentes | el termino o palabras usadas en la busqueda |
+|[`input_method`](../tutorial-extras/parametros-basicos.md#input_method)| `string` | No | voice | el metodo de entrada usado en la busqueda en Web |
+|[`input_mode`](../tutorial-extras/parametros-basicos.md#input_mode)| `string` | No | voice | el metodo de entrada usado en la busqueda en App|
 |[`dispositivo`](../tutorial-extras/parametros-basicos.md#dispositivo)| `string` | No | Samsung Galaxy S8| Nombre del dispositivo donde se esta navegando |
 |[`sistema_operativo`](../tutorial-extras/parametros-basicos.md#sistema_operativo)| `string` | No | Android 14| Nombre OS |
 |[`nombre_dia`](../tutorial-extras/parametros-basicos.md#nombre_dia)| `string` | No | Miercoles | Nombre del dia de la semana |
@@ -386,6 +388,23 @@ Se usa para medir cuando un usuario ingresa a la App a través de un deeplink. R
 |[`customer_branch_office_description`](../tutorial-extras/parametros-basicos.md#customer_branch_office_description)| `string` | No | Bogota Norte | Descripcion de la sucursal del cliente |
 |[`customer_cluster`](../tutorial-extras/parametros-basicos.md#customer_cluster)| `string` | No | Cluster A | Cluster al que pertenece el cliente |
 |[`date`](../tutorial-extras/parametros-basicos.md#date)| `string` | Si | 2025-01-03 10:30:00 | Fecha y hora en que se registro el evento |
+
+---
+---
+
+### `voice_search`
+
+Se usa para medir cuando el usuario realiza una busqueda por voz en el catalogo de productos.
+
+#### Parametros
+
+| Nombre | Tipo | Obligatorio | Ejemplo | Descripcion |
+| --- | --- | --- | --- | --- |
+|[`voice_step`](../tutorial-extras/parametros-basicos.md#voice_step)| `string` | No | started | Cuando se activa la busqueda por voz: started, permission_denied, no_speech, error o submitted. |
+|[`voice_error`](../tutorial-extras/parametros-basicos.md#voice_error)| `string` | No | not-allowed | Código del error. Solo viene con permission_denied, no_speech o error |
+|[`dispositivo`](../tutorial-extras/parametros-basicos.md#dispositivo)| `string` | No | Samsung Galaxy S8| Nombre del dispositivo donde se esta navegando |
+|[`sistema_operativo`](../tutorial-extras/parametros-basicos.md#sistema_operativo)| `string` | No | Android 14| Nombre OS |
+|[`nombre_dia`](../tutorial-extras/parametros-basicos.md#nombre_dia)| `string` | No | Miercoles | Nombre del dia de la semana |
 
 ---
 ---

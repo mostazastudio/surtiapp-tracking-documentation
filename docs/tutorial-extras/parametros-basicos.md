@@ -430,3 +430,43 @@ Codigo del cupon al que apunta el deeplink
 **Se usa en los siguientes eventos:**
 
 - [`deeplink`](../tutorial-basics/eventos.md#deeplink)
+
+### `input_method`
+
+El metodo de entrada usado en la busqueda en Web
+
+*Ejemplo:* voice
+
+**Se usa en los siguientes eventos:**
+
+- [`search`](../tutorial-basics/eventos.md#search)
+
+### `input_mode`
+
+El metodo de entrada usado en la busqueda en App
+
+*Ejemplo:* voice
+
+**Se usa en los siguientes eventos:**
+
+- [`search`](../tutorial-basics/eventos.md#search)
+
+### `voice_step`
+
+Cuando se activa la busqueda por voz: started, permission_denied, no_speech, error o submitted
+
+*Ejemplo:* started
+
+**Se usa en los siguientes eventos:**
+
+- [`voice_search`](../tutorial-basics/eventos.md#voice_search)
+
+### `voice_error`
+
+Código del error. Solo viene con permission_denied, no_speech o error
+
+*Ejemplo:* not-allowed
+
+**Se usa en los siguientes eventos:**
+
+- [`voice_search`](../tutorial-basics/eventos.md#voice_search)
